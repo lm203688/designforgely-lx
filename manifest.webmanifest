@@ -1,0 +1,16 @@
+{
+  "name": "DesignForgeLy",
+  "short_name": "Design",
+  "description": "Design social media images, cards, banners, and headers from self-built templates, then export a PNG or a PDF at the exact size. Choose from six social sizes, edit text, shapes, and layers, and apply a brand kit. Local-first: everything stays on your device, and the templates are self-built (no third-party design asset is reused). No servers, no accounts, no telemetry. Free tier exports up to 3 designs per month with a small watermark. Pro is a one-time $39.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#0e7490",
+  "orientation": "any",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-44.svg", "sizes": "44x44", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-192.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
