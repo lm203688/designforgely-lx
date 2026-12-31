@@ -1,0 +1,47 @@
+{
+  "name": "DesignForgeLy",
+  "modules": [
+    "db",
+    "designforgely",
+    "pro"
+  ],
+  "primaryTab": "designforgely",
+  "modulesCfg": {
+    "db": {
+      "name": "designforgely",
+      "version": 1,
+      "stores": [
+        {
+          "name": "designs",
+          "keyPath": "id",
+          "indexes": [
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        },
+        {
+          "name": "templates",
+          "keyPath": "id"
+        },
+        {
+          "name": "brands",
+          "keyPath": "id"
+        }
+      ]
+    },
+    "designforgely": {
+      "freeExportLimit": 3
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "",
+  "proKey": "designforgely",
+  "proPrice": "39",
+  "about": {
+    "name": "DesignForgeLy",
+    "body": "<p>DesignForgeLy is a local-first graphic design and social media image tool. You pick a self-built template, choose a social size, edit text, shapes, and layers, and export a PNG or a PDF at the exact size. All data stays on your device. No servers, no accounts, no telemetry, and no AI generation.</p><h3>Templates</h3><p>All templates and brand kits are self-built for DesignForgeLy. We do not reuse or resell assets from Canva, Adobe Express, PosterMyWall, or any other tool.</p><h3>Payments and license</h3><p>Pro is a one-time payment through our payment provider (Paddle). The license key is checked by our license verification service (a Cloudflare Worker). Your key is not stored beyond that verification.</p><h3>Limits</h3><p>The free tier exports up to 3 designs per month with a small watermark, across all sizes and the core templates. Pro is a one-time payment that unlocks unlimited exports, no watermark, PDF export, brand kits, and template packs.</p>"
+  }
+}
